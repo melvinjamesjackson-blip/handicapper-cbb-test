@@ -1,619 +1,9 @@
 {
-  "updated_at": "2026-12-07T02:09:54.236958-06:00",
+  "updated_at": "2026-12-07T20:58:57.358635-06:00",
   "slates": {
     "2026-12-07": {
       "day": "2026-12-07",
       "games": [
-        {
-          "id": "401926209",
-          "date": "2026-12-07",
-          "tipoff_et": "11:00 AM ET",
-          "home_id": "2717",
-          "away_id": "2896",
-          "home": "Western Carolina Catamounts",
-          "away": "Southern Virginia Knights",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "10:00 AM CT",
-          "venue": "Ramsey Center",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": false,
-          "reason": "Historical baseline unavailable: prior-season coverage required.",
-          "comparison_reason": "Insufficient current-season rating data",
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401926204",
-          "date": "2026-12-07",
-          "tipoff_et": "06:00 PM ET",
-          "home_id": "2678",
-          "away_id": "111180",
-          "home": "VMI Keydets",
-          "away": "Christendom Crusaders",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "5:00 PM CT",
-          "venue": "Cameron Hall",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": false,
-          "reason": "Historical baseline unavailable: prior-season coverage required.",
-          "comparison_reason": "Insufficient current-season rating data",
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401912235",
-          "date": "2026-12-07",
-          "tipoff_et": "06:00 PM ET",
-          "home_id": "349",
-          "away_id": "122196",
-          "home": "Army Black Knights",
-          "away": "York (NY) Cardinals",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "5:00 PM CT",
-          "venue": "Christl Arena",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": false,
-          "reason": "Historical baseline unavailable: prior-season coverage required.",
-          "comparison_reason": "Insufficient current-season rating data",
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401921882",
-          "date": "2026-12-07",
-          "tipoff_et": "07:00 PM ET",
-          "home_id": "2294",
-          "away_id": "84",
-          "home": "Iowa Hawkeyes",
-          "away": "Indiana Hoosiers",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "6:00 PM CT",
-          "venue": "Carver-Hawkeye Arena",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": true,
-          "pred_home": 74.8,
-          "pred_away": 69.3,
-          "home_margin": 5.5,
-          "total": 144.0,
-          "home_prior_games": 37,
-          "away_prior_games": 32,
-          "projection_source": "Historical baseline",
-          "comparison": {
-            "home_margin": 2.2,
-            "pred_home": 74.4,
-            "pred_away": 72.2,
-            "home_current_games": 8,
-            "away_current_games": 10,
-            "current_data_through": "2026-12-06",
-            "venue_margin": 3
-          },
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401921188",
-          "date": "2026-12-07",
-          "tipoff_et": "07:00 PM ET",
-          "home_id": "322",
-          "away_id": "219",
-          "home": "Lafayette Leopards",
-          "away": "Pennsylvania Quakers",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "6:00 PM CT",
-          "venue": "Kirby Sports Center",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": true,
-          "pred_home": 71.6,
-          "pred_away": 76.4,
-          "home_margin": -4.8,
-          "total": 148.0,
-          "home_prior_games": 32,
-          "away_prior_games": 30,
-          "projection_source": "Historical baseline",
-          "comparison": {
-            "home_margin": 1.2,
-            "pred_home": 76.8,
-            "pred_away": 75.6,
-            "home_current_games": 11,
-            "away_current_games": 11,
-            "current_data_through": "2026-12-06",
-            "venue_margin": 3
-          },
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401920986",
-          "date": "2026-12-07",
-          "tipoff_et": "07:00 PM ET",
-          "home_id": "2320",
-          "away_id": "2837",
-          "home": "Lamar Cardinals",
-          "away": "East Texas A&M Lions",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "6:00 PM CT",
-          "venue": "Montagne Center",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": true,
-          "pred_home": 73.5,
-          "pred_away": 67.0,
-          "home_margin": 6.5,
-          "total": 140.5,
-          "home_prior_games": 31,
-          "away_prior_games": 32,
-          "projection_source": "Historical baseline",
-          "comparison": {
-            "home_margin": 13.9,
-            "pred_home": 83.9,
-            "pred_away": 70.0,
-            "home_current_games": 8,
-            "away_current_games": 9,
-            "current_data_through": "2026-12-06",
-            "venue_margin": 3
-          },
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401920871",
-          "date": "2026-12-07",
-          "tipoff_et": "07:00 PM ET",
-          "home_id": "2550",
-          "away_id": "2885",
-          "home": "Seton Hall Pirates",
-          "away": "NJIT Highlanders",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "6:00 PM CT",
-          "venue": "Prudential Center",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": true,
-          "pred_home": 74.0,
-          "pred_away": 58.8,
-          "home_margin": 15.2,
-          "total": 132.9,
-          "home_prior_games": 33,
-          "away_prior_games": 33,
-          "projection_source": "Historical baseline",
-          "comparison": {
-            "home_margin": 16.8,
-            "pred_home": 78.4,
-            "pred_away": 61.6,
-            "home_current_games": 9,
-            "away_current_games": 11,
-            "current_data_through": "2026-12-06",
-            "venue_margin": 3
-          },
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401920821",
-          "date": "2026-12-07",
-          "tipoff_et": "07:00 PM ET",
-          "home_id": "2545",
-          "away_id": "2277",
-          "home": "SE Louisiana Lions",
-          "away": "Houston Christian Huskies",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "6:00 PM CT",
-          "venue": "University Center",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": true,
-          "pred_home": 68.4,
-          "pred_away": 64.9,
-          "home_margin": 3.5,
-          "total": 133.3,
-          "home_prior_games": 31,
-          "away_prior_games": 32,
-          "projection_source": "Historical baseline",
-          "comparison": {
-            "home_margin": -5.9,
-            "pred_home": 70.6,
-            "pred_away": 76.4,
-            "home_current_games": 9,
-            "away_current_games": 9,
-            "current_data_through": "2026-12-06",
-            "venue_margin": 3
-          },
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401920204",
-          "date": "2026-12-07",
-          "tipoff_et": "07:00 PM ET",
-          "home_id": "2670",
-          "away_id": "2428",
-          "home": "VCU Rams",
-          "away": "North Carolina Central Eagles",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "6:00 PM CT",
-          "venue": "Siegel Center",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": true,
-          "pred_home": 85.9,
-          "pred_away": 66.8,
-          "home_margin": 19.1,
-          "total": 152.6,
-          "home_prior_games": 36,
-          "away_prior_games": 32,
-          "projection_source": "Historical baseline",
-          "comparison": {
-            "home_margin": 8.9,
-            "pred_home": 78.4,
-            "pred_away": 69.5,
-            "home_current_games": 8,
-            "away_current_games": 10,
-            "current_data_through": "2026-12-06",
-            "venue_margin": 3
-          },
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401919832",
-          "date": "2026-12-07",
-          "tipoff_et": "07:00 PM ET",
-          "home_id": "2154",
-          "away_id": "2385",
-          "home": "Coppin State Eagles",
-          "away": "Mercyhurst Lakers",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "6:00 PM CT",
-          "venue": "Physical Education Complex",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": true,
-          "pred_home": 65.4,
-          "pred_away": 74.9,
-          "home_margin": -9.5,
-          "total": 140.3,
-          "home_prior_games": 31,
-          "away_prior_games": 34,
-          "projection_source": "Historical baseline",
-          "comparison": {
-            "home_margin": 0.6,
-            "pred_home": 68.3,
-            "pred_away": 67.7,
-            "home_current_games": 10,
-            "away_current_games": 11,
-            "current_data_through": "2026-12-06",
-            "venue_margin": 3
-          },
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401911384",
-          "date": "2026-12-07",
-          "tipoff_et": "07:00 PM ET",
-          "home_id": "2127",
-          "away_id": "2684",
-          "home": "Charleston Southern Buccaneers",
-          "away": "Warren Wilson Owls",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "6:00 PM CT",
-          "venue": "Buccaneer Fieldhouse",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": false,
-          "reason": "Historical baseline unavailable: prior-season coverage required.",
-          "comparison_reason": "Insufficient current-season rating data",
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401911205",
-          "date": "2026-12-07",
-          "tipoff_et": "07:00 PM ET",
-          "home_id": "2230",
-          "away_id": "161",
-          "home": "Fordham Rams",
-          "away": "Fairleigh Dickinson Knights",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "6:00 PM CT",
-          "venue": "Rose Hill Gym",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": true,
-          "pred_home": 71.4,
-          "pred_away": 60.8,
-          "home_margin": 10.5,
-          "total": 132.2,
-          "home_prior_games": 32,
-          "away_prior_games": 32,
-          "projection_source": "Historical baseline",
-          "comparison": {
-            "home_margin": 9.1,
-            "pred_home": 75.9,
-            "pred_away": 66.8,
-            "home_current_games": 11,
-            "away_current_games": 10,
-            "current_data_through": "2026-12-06",
-            "venue_margin": 3
-          },
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401906796",
-          "date": "2026-12-07",
-          "tipoff_et": "07:00 PM ET",
-          "home_id": "344",
-          "away_id": "2010",
-          "home": "Mississippi State Bulldogs",
-          "away": "Alabama A&M Bulldogs",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "6:00 PM CT",
-          "venue": "Humphrey Coliseum",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": true,
-          "pred_home": 79.1,
-          "pred_away": 71.0,
-          "home_margin": 8.2,
-          "total": 150.1,
-          "home_prior_games": 32,
-          "away_prior_games": 33,
-          "projection_source": "Historical baseline",
-          "comparison": {
-            "home_margin": 6.2,
-            "pred_home": 78.2,
-            "pred_away": 72.0,
-            "home_current_games": 9,
-            "away_current_games": 8,
-            "current_data_through": "2026-12-06",
-            "venue_margin": 3
-          },
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401926220",
-          "date": "2026-12-07",
-          "tipoff_et": "07:30 PM ET",
-          "home_id": "2635",
-          "away_id": "111922",
-          "home": "Tennessee Tech Golden Eagles",
-          "away": "Welch Flames",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "6:30 PM CT",
-          "venue": "Hooper Eblen Center",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": false,
-          "reason": "Historical baseline unavailable: prior-season coverage required.",
-          "comparison_reason": "Insufficient current-season rating data",
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401925052",
-          "date": "2026-12-07",
-          "tipoff_et": "07:30 PM ET",
-          "home_id": "2443",
-          "away_id": "357",
-          "home": "LSU New Orleans Privateers",
-          "away": "Texas A&M-Corpus Christi Islanders",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "6:30 PM CT",
-          "venue": "Lakefront Arena",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": true,
-          "pred_home": 72.9,
-          "pred_away": 74.4,
-          "home_margin": -1.5,
-          "total": 147.4,
-          "home_prior_games": 33,
-          "away_prior_games": 33,
-          "projection_source": "Historical baseline",
-          "comparison": {
-            "home_margin": -5.3,
-            "pred_home": 72.2,
-            "pred_away": 77.6,
-            "home_current_games": 9,
-            "away_current_games": 9,
-            "current_data_through": "2026-12-06",
-            "venue_margin": 3
-          },
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401924994",
-          "date": "2026-12-07",
-          "tipoff_et": "07:30 PM ET",
-          "home_id": "2377",
-          "away_id": "2916",
-          "home": "McNeese Cowboys",
-          "away": "Incarnate Word Cardinals",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "6:30 PM CT",
-          "venue": "Townsley Law Arena",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": true,
-          "pred_home": 81.0,
-          "pred_away": 67.9,
-          "home_margin": 13.1,
-          "total": 148.9,
-          "home_prior_games": 34,
-          "away_prior_games": 31,
-          "projection_source": "Historical baseline",
-          "comparison": {
-            "home_margin": 12.2,
-            "pred_home": 83.0,
-            "pred_away": 70.8,
-            "home_current_games": 7,
-            "away_current_games": 9,
-            "current_data_through": "2026-12-06",
-            "venue_margin": 3
-          },
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401917562",
-          "date": "2026-12-07",
-          "tipoff_et": "07:30 PM ET",
-          "home_id": "2351",
-          "away_id": "526",
-          "home": "Loyola Marymount Lions",
-          "away": "Florida Gulf Coast Eagles",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "6:30 PM CT",
-          "venue": "Gersten Pavilion",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": true,
-          "pred_home": 76.2,
-          "pred_away": 71.4,
-          "home_margin": 4.9,
-          "total": 147.6,
-          "home_prior_games": 32,
-          "away_prior_games": 34,
-          "projection_source": "Historical baseline",
-          "comparison": {
-            "home_margin": 2.3,
-            "pred_home": 76.6,
-            "pred_away": 74.4,
-            "home_current_games": 10,
-            "away_current_games": 10,
-            "current_data_through": "2026-12-06",
-            "venue_margin": 3
-          },
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
         {
           "id": "401918458",
           "date": "2026-12-07",
@@ -626,7 +16,7 @@
           "completed": false,
           "tipoff_ct": "7:00 PM CT",
           "venue": "The Sandy and John Black Pavilion at Ole Miss",
-          "schedule_status": "Scheduled",
+          "schedule_status": "In Progress",
           "inactive": false,
           "projection_available": true,
           "pred_home": 79.5,
@@ -666,7 +56,7 @@
           "completed": false,
           "tipoff_ct": "8:00 PM CT",
           "venue": "Worthington Arena",
-          "schedule_status": "Scheduled",
+          "schedule_status": "In Progress",
           "inactive": false,
           "projection_available": false,
           "reason": "Historical baseline unavailable: prior-season coverage required.",
@@ -692,7 +82,7 @@
           "completed": false,
           "tipoff_ct": "8:00 PM CT",
           "venue": "Lloyd Noble Center",
-          "schedule_status": "Scheduled",
+          "schedule_status": "Halftime",
           "inactive": false,
           "projection_available": true,
           "pred_home": 86.6,
@@ -708,6 +98,650 @@
             "pred_away": 66.7,
             "home_current_games": 9,
             "away_current_games": 8,
+            "current_data_through": "2026-12-06",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401921882",
+          "date": "2026-12-07",
+          "tipoff_et": "07:00 PM ET",
+          "home_id": "2294",
+          "away_id": "84",
+          "home": "Iowa Hawkeyes",
+          "away": "Indiana Hoosiers",
+          "neutral": false,
+          "completed": true,
+          "home_score": 71,
+          "away_score": 91,
+          "tipoff_ct": "6:00 PM CT",
+          "venue": "Carver-Hawkeye Arena",
+          "schedule_status": "Final",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 74.8,
+          "pred_away": 69.3,
+          "home_margin": 5.5,
+          "total": 144.0,
+          "home_prior_games": 37,
+          "away_prior_games": 32,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": 2.2,
+            "pred_home": 74.4,
+            "pred_away": 72.2,
+            "home_current_games": 8,
+            "away_current_games": 10,
+            "current_data_through": "2026-12-06",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401926209",
+          "date": "2026-12-07",
+          "tipoff_et": "11:00 AM ET",
+          "home_id": "2717",
+          "away_id": "2896",
+          "home": "Western Carolina Catamounts",
+          "away": "Southern Virginia Knights",
+          "neutral": false,
+          "completed": true,
+          "home_score": 87,
+          "away_score": 45,
+          "tipoff_ct": "10:00 AM CT",
+          "venue": "Ramsey Center",
+          "schedule_status": "Final",
+          "inactive": false,
+          "projection_available": false,
+          "reason": "Historical baseline unavailable: prior-season coverage required.",
+          "comparison_reason": "Insufficient current-season rating data",
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401926204",
+          "date": "2026-12-07",
+          "tipoff_et": "06:00 PM ET",
+          "home_id": "2678",
+          "away_id": "111180",
+          "home": "VMI Keydets",
+          "away": "Christendom Crusaders",
+          "neutral": false,
+          "completed": true,
+          "home_score": 90,
+          "away_score": 41,
+          "tipoff_ct": "5:00 PM CT",
+          "venue": "Cameron Hall",
+          "schedule_status": "Final",
+          "inactive": false,
+          "projection_available": false,
+          "reason": "Historical baseline unavailable: prior-season coverage required.",
+          "comparison_reason": "Insufficient current-season rating data",
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401912235",
+          "date": "2026-12-07",
+          "tipoff_et": "06:00 PM ET",
+          "home_id": "349",
+          "away_id": "122196",
+          "home": "Army Black Knights",
+          "away": "York (NY) Cardinals",
+          "neutral": false,
+          "completed": true,
+          "home_score": 88,
+          "away_score": 36,
+          "tipoff_ct": "5:00 PM CT",
+          "venue": "Christl Arena",
+          "schedule_status": "Final",
+          "inactive": false,
+          "projection_available": false,
+          "reason": "Historical baseline unavailable: prior-season coverage required.",
+          "comparison_reason": "Insufficient current-season rating data",
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401921188",
+          "date": "2026-12-07",
+          "tipoff_et": "07:00 PM ET",
+          "home_id": "322",
+          "away_id": "219",
+          "home": "Lafayette Leopards",
+          "away": "Pennsylvania Quakers",
+          "neutral": false,
+          "completed": true,
+          "home_score": 75,
+          "away_score": 82,
+          "tipoff_ct": "6:00 PM CT",
+          "venue": "Kirby Sports Center",
+          "schedule_status": "Final",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 71.6,
+          "pred_away": 76.4,
+          "home_margin": -4.8,
+          "total": 148.0,
+          "home_prior_games": 32,
+          "away_prior_games": 30,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": 1.2,
+            "pred_home": 76.8,
+            "pred_away": 75.6,
+            "home_current_games": 11,
+            "away_current_games": 11,
+            "current_data_through": "2026-12-06",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401920986",
+          "date": "2026-12-07",
+          "tipoff_et": "07:00 PM ET",
+          "home_id": "2320",
+          "away_id": "2837",
+          "home": "Lamar Cardinals",
+          "away": "East Texas A&M Lions",
+          "neutral": false,
+          "completed": true,
+          "home_score": 90,
+          "away_score": 74,
+          "tipoff_ct": "6:00 PM CT",
+          "venue": "Montagne Center",
+          "schedule_status": "Final",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 73.5,
+          "pred_away": 67.0,
+          "home_margin": 6.5,
+          "total": 140.5,
+          "home_prior_games": 31,
+          "away_prior_games": 32,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": 13.9,
+            "pred_home": 83.9,
+            "pred_away": 70.0,
+            "home_current_games": 8,
+            "away_current_games": 9,
+            "current_data_through": "2026-12-06",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401920871",
+          "date": "2026-12-07",
+          "tipoff_et": "07:00 PM ET",
+          "home_id": "2550",
+          "away_id": "2885",
+          "home": "Seton Hall Pirates",
+          "away": "NJIT Highlanders",
+          "neutral": false,
+          "completed": true,
+          "home_score": 70,
+          "away_score": 33,
+          "tipoff_ct": "6:00 PM CT",
+          "venue": "Prudential Center",
+          "schedule_status": "Final",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 74.0,
+          "pred_away": 58.8,
+          "home_margin": 15.2,
+          "total": 132.9,
+          "home_prior_games": 33,
+          "away_prior_games": 33,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": 16.8,
+            "pred_home": 78.4,
+            "pred_away": 61.6,
+            "home_current_games": 9,
+            "away_current_games": 11,
+            "current_data_through": "2026-12-06",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401920821",
+          "date": "2026-12-07",
+          "tipoff_et": "07:00 PM ET",
+          "home_id": "2545",
+          "away_id": "2277",
+          "home": "SE Louisiana Lions",
+          "away": "Houston Christian Huskies",
+          "neutral": false,
+          "completed": true,
+          "home_score": 84,
+          "away_score": 77,
+          "tipoff_ct": "6:00 PM CT",
+          "venue": "University Center",
+          "schedule_status": "Final",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 68.4,
+          "pred_away": 64.9,
+          "home_margin": 3.5,
+          "total": 133.3,
+          "home_prior_games": 31,
+          "away_prior_games": 32,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": -5.9,
+            "pred_home": 70.6,
+            "pred_away": 76.4,
+            "home_current_games": 9,
+            "away_current_games": 9,
+            "current_data_through": "2026-12-06",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401920204",
+          "date": "2026-12-07",
+          "tipoff_et": "07:00 PM ET",
+          "home_id": "2670",
+          "away_id": "2428",
+          "home": "VCU Rams",
+          "away": "North Carolina Central Eagles",
+          "neutral": false,
+          "completed": true,
+          "home_score": 93,
+          "away_score": 63,
+          "tipoff_ct": "6:00 PM CT",
+          "venue": "Siegel Center",
+          "schedule_status": "Final",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 85.9,
+          "pred_away": 66.8,
+          "home_margin": 19.1,
+          "total": 152.6,
+          "home_prior_games": 36,
+          "away_prior_games": 32,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": 8.9,
+            "pred_home": 78.4,
+            "pred_away": 69.5,
+            "home_current_games": 8,
+            "away_current_games": 10,
+            "current_data_through": "2026-12-06",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401919832",
+          "date": "2026-12-07",
+          "tipoff_et": "07:00 PM ET",
+          "home_id": "2154",
+          "away_id": "2385",
+          "home": "Coppin State Eagles",
+          "away": "Mercyhurst Lakers",
+          "neutral": false,
+          "completed": true,
+          "home_score": 87,
+          "away_score": 89,
+          "tipoff_ct": "6:00 PM CT",
+          "venue": "Physical Education Complex",
+          "schedule_status": "Final",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 65.4,
+          "pred_away": 74.9,
+          "home_margin": -9.5,
+          "total": 140.3,
+          "home_prior_games": 31,
+          "away_prior_games": 34,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": 0.6,
+            "pred_home": 68.3,
+            "pred_away": 67.7,
+            "home_current_games": 10,
+            "away_current_games": 11,
+            "current_data_through": "2026-12-06",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401911384",
+          "date": "2026-12-07",
+          "tipoff_et": "07:00 PM ET",
+          "home_id": "2127",
+          "away_id": "2684",
+          "home": "Charleston Southern Buccaneers",
+          "away": "Warren Wilson Owls",
+          "neutral": false,
+          "completed": true,
+          "home_score": 112,
+          "away_score": 76,
+          "tipoff_ct": "6:00 PM CT",
+          "venue": "Buccaneer Fieldhouse",
+          "schedule_status": "Final",
+          "inactive": false,
+          "projection_available": false,
+          "reason": "Historical baseline unavailable: prior-season coverage required.",
+          "comparison_reason": "Insufficient current-season rating data",
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401911205",
+          "date": "2026-12-07",
+          "tipoff_et": "07:00 PM ET",
+          "home_id": "2230",
+          "away_id": "161",
+          "home": "Fordham Rams",
+          "away": "Fairleigh Dickinson Knights",
+          "neutral": false,
+          "completed": true,
+          "home_score": 89,
+          "away_score": 88,
+          "tipoff_ct": "6:00 PM CT",
+          "venue": "Rose Hill Gym",
+          "schedule_status": "Final",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 71.4,
+          "pred_away": 60.8,
+          "home_margin": 10.5,
+          "total": 132.2,
+          "home_prior_games": 32,
+          "away_prior_games": 32,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": 9.1,
+            "pred_home": 75.9,
+            "pred_away": 66.8,
+            "home_current_games": 11,
+            "away_current_games": 10,
+            "current_data_through": "2026-12-06",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401906796",
+          "date": "2026-12-07",
+          "tipoff_et": "07:00 PM ET",
+          "home_id": "344",
+          "away_id": "2010",
+          "home": "Mississippi State Bulldogs",
+          "away": "Alabama A&M Bulldogs",
+          "neutral": false,
+          "completed": true,
+          "home_score": 89,
+          "away_score": 57,
+          "tipoff_ct": "6:00 PM CT",
+          "venue": "Humphrey Coliseum",
+          "schedule_status": "Final",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 79.1,
+          "pred_away": 71.0,
+          "home_margin": 8.2,
+          "total": 150.1,
+          "home_prior_games": 32,
+          "away_prior_games": 33,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": 6.2,
+            "pred_home": 78.2,
+            "pred_away": 72.0,
+            "home_current_games": 9,
+            "away_current_games": 8,
+            "current_data_through": "2026-12-06",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401926220",
+          "date": "2026-12-07",
+          "tipoff_et": "07:30 PM ET",
+          "home_id": "2635",
+          "away_id": "111922",
+          "home": "Tennessee Tech Golden Eagles",
+          "away": "Welch Flames",
+          "neutral": false,
+          "completed": true,
+          "home_score": 120,
+          "away_score": 65,
+          "tipoff_ct": "6:30 PM CT",
+          "venue": "Hooper Eblen Center",
+          "schedule_status": "Final",
+          "inactive": false,
+          "projection_available": false,
+          "reason": "Historical baseline unavailable: prior-season coverage required.",
+          "comparison_reason": "Insufficient current-season rating data",
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401925052",
+          "date": "2026-12-07",
+          "tipoff_et": "07:30 PM ET",
+          "home_id": "2443",
+          "away_id": "357",
+          "home": "LSU New Orleans Privateers",
+          "away": "Texas A&M-Corpus Christi Islanders",
+          "neutral": false,
+          "completed": true,
+          "home_score": 77,
+          "away_score": 86,
+          "tipoff_ct": "6:30 PM CT",
+          "venue": "Lakefront Arena",
+          "schedule_status": "Final",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 72.9,
+          "pred_away": 74.4,
+          "home_margin": -1.5,
+          "total": 147.4,
+          "home_prior_games": 33,
+          "away_prior_games": 33,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": -5.3,
+            "pred_home": 72.2,
+            "pred_away": 77.6,
+            "home_current_games": 9,
+            "away_current_games": 9,
+            "current_data_through": "2026-12-06",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401924994",
+          "date": "2026-12-07",
+          "tipoff_et": "07:30 PM ET",
+          "home_id": "2377",
+          "away_id": "2916",
+          "home": "McNeese Cowboys",
+          "away": "Incarnate Word Cardinals",
+          "neutral": false,
+          "completed": true,
+          "home_score": 70,
+          "away_score": 64,
+          "tipoff_ct": "6:30 PM CT",
+          "venue": "Townsley Law Arena",
+          "schedule_status": "Final",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 81.0,
+          "pred_away": 67.9,
+          "home_margin": 13.1,
+          "total": 148.9,
+          "home_prior_games": 34,
+          "away_prior_games": 31,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": 12.2,
+            "pred_home": 83.0,
+            "pred_away": 70.8,
+            "home_current_games": 7,
+            "away_current_games": 9,
+            "current_data_through": "2026-12-06",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401917562",
+          "date": "2026-12-07",
+          "tipoff_et": "07:30 PM ET",
+          "home_id": "2351",
+          "away_id": "526",
+          "home": "Loyola Marymount Lions",
+          "away": "Florida Gulf Coast Eagles",
+          "neutral": false,
+          "completed": true,
+          "home_score": 73,
+          "away_score": 69,
+          "tipoff_ct": "6:30 PM CT",
+          "venue": "Gersten Pavilion",
+          "schedule_status": "Final",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 76.2,
+          "pred_away": 71.4,
+          "home_margin": 4.9,
+          "total": 147.6,
+          "home_prior_games": 32,
+          "away_prior_games": 34,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": 2.3,
+            "pred_home": 76.6,
+            "pred_away": 74.4,
+            "home_current_games": 10,
+            "away_current_games": 10,
             "current_data_through": "2026-12-06",
             "venue_margin": 3
           },
@@ -938,46 +972,6 @@
           }
         },
         {
-          "id": "401920431",
-          "date": "2026-12-08",
-          "tipoff_et": "07:00 PM ET",
-          "home_id": "258",
-          "away_id": "2065",
-          "home": "Virginia Cavaliers",
-          "away": "Bethune-Cookman Wildcats",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "6:00 PM CT",
-          "venue": "John Paul Jones Arena",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": true,
-          "pred_home": 84.8,
-          "pred_away": 65.6,
-          "home_margin": 19.2,
-          "total": 150.5,
-          "home_prior_games": 36,
-          "away_prior_games": 32,
-          "projection_source": "Historical baseline",
-          "comparison": {
-            "home_margin": 16.1,
-            "pred_home": 85.7,
-            "pred_away": 69.7,
-            "home_current_games": 10,
-            "away_current_games": 9,
-            "current_data_through": "2026-12-06",
-            "venue_margin": 3
-          },
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
           "id": "401921883",
           "date": "2026-12-08",
           "tipoff_et": "07:00 PM ET",
@@ -1004,6 +998,46 @@
             "pred_home": 74.1,
             "pred_away": 83.2,
             "home_current_games": 9,
+            "away_current_games": 9,
+            "current_data_through": "2026-12-06",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401920431",
+          "date": "2026-12-08",
+          "tipoff_et": "07:00 PM ET",
+          "home_id": "258",
+          "away_id": "2065",
+          "home": "Virginia Cavaliers",
+          "away": "Bethune-Cookman Wildcats",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "6:00 PM CT",
+          "venue": "John Paul Jones Arena",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 84.8,
+          "pred_away": 65.6,
+          "home_margin": 19.2,
+          "total": 150.5,
+          "home_prior_games": 36,
+          "away_prior_games": 32,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": 16.1,
+            "pred_home": 85.7,
+            "pred_away": 69.7,
+            "home_current_games": 10,
             "away_current_games": 9,
             "current_data_through": "2026-12-06",
             "venue_margin": 3
