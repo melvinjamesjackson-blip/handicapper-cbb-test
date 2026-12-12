@@ -1,649 +1,6 @@
 {
-  "updated_at": "2026-12-11T00:36:30.237275-06:00",
+  "updated_at": "2026-12-12T00:33:40.144449-06:00",
   "slates": {
-    "2026-12-11": {
-      "day": "2026-12-11",
-      "games": [
-        {
-          "id": "401927372",
-          "date": "2026-12-11",
-          "tipoff_et": "12:00 PM ET",
-          "home_id": "339",
-          "away_id": "2855",
-          "home": "Evansville Purple Aces",
-          "away": "Brescia Bearcats",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "11:00 AM CT",
-          "venue": "Ford Center",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": false,
-          "reason": "Historical baseline unavailable: prior-season coverage required.",
-          "comparison_reason": "Insufficient current-season rating data",
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401926231",
-          "date": "2026-12-11",
-          "tipoff_et": "12:00 PM ET",
-          "home_id": "2636",
-          "away_id": "2172",
-          "home": "UTSA Roadrunners",
-          "away": "Denver Pioneers",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "11:00 AM CT",
-          "venue": "UTSA Convocation Center",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": true,
-          "pred_home": 77.5,
-          "pred_away": 83.7,
-          "home_margin": -6.2,
-          "total": 161.3,
-          "home_prior_games": 30,
-          "away_prior_games": 32,
-          "projection_source": "Historical baseline",
-          "comparison": {
-            "home_margin": -1.6,
-            "pred_home": 73.1,
-            "pred_away": 74.7,
-            "home_current_games": 10,
-            "away_current_games": 11,
-            "current_data_through": "2026-12-10",
-            "venue_margin": 3
-          },
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401929375",
-          "date": "2026-12-11",
-          "tipoff_et": "07:00 PM ET",
-          "home_id": "2453",
-          "away_id": "2161",
-          "home": "North Alabama Lions",
-          "away": "Cumberland Phoenix",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "6:00 PM CT",
-          "venue": "CB&S Bank Arena at Flowers Hall",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": false,
-          "reason": "Historical baseline unavailable: prior-season coverage required.",
-          "comparison_reason": "Insufficient current-season rating data",
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401926798",
-          "date": "2026-12-11",
-          "tipoff_et": "07:00 PM ET",
-          "home_id": "2335",
-          "away_id": "3077",
-          "home": "Liberty Flames",
-          "away": "Kentucky Christian Knights",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "6:00 PM CT",
-          "venue": "Liberty Arena (VA)",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": false,
-          "reason": "Historical baseline unavailable: prior-season coverage required.",
-          "comparison_reason": "Insufficient current-season rating data",
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401925928",
-          "date": "2026-12-11",
-          "tipoff_et": "07:00 PM ET",
-          "home_id": "94",
-          "away_id": "2569",
-          "home": "Northern Kentucky Norse",
-          "away": "South Carolina State Bulldogs",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "6:00 PM CT",
-          "venue": "Truist Arena",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": true,
-          "pred_home": 85.9,
-          "pred_away": 67.4,
-          "home_margin": 18.6,
-          "total": 153.3,
-          "home_prior_games": 34,
-          "away_prior_games": 32,
-          "projection_source": "Historical baseline",
-          "comparison": {
-            "home_margin": 6.2,
-            "pred_home": 77.2,
-            "pred_away": 71.1,
-            "home_current_games": 11,
-            "away_current_games": 10,
-            "current_data_through": "2026-12-10",
-            "venue_margin": 3
-          },
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401918963",
-          "date": "2026-12-11",
-          "tipoff_et": "07:00 PM ET",
-          "home_id": "152",
-          "away_id": "2430",
-          "home": "NC State Wolfpack",
-          "away": "UNC Greensboro Spartans",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "6:00 PM CT",
-          "venue": "Reynolds Coliseum",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": true,
-          "pred_home": 89.2,
-          "pred_away": 74.1,
-          "home_margin": 15.0,
-          "total": 163.3,
-          "home_prior_games": 34,
-          "away_prior_games": 34,
-          "projection_source": "Historical baseline",
-          "comparison": {
-            "home_margin": 10.4,
-            "pred_home": 83.0,
-            "pred_away": 72.6,
-            "home_current_games": 10,
-            "away_current_games": 10,
-            "current_data_through": "2026-12-10",
-            "venue_margin": 3
-          },
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401912236",
-          "date": "2026-12-11",
-          "tipoff_et": "07:00 PM ET",
-          "home_id": "171",
-          "away_id": "349",
-          "home": "Columbia Lions",
-          "away": "Army Black Knights",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "6:00 PM CT",
-          "venue": "Levien Gymnasium",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": true,
-          "pred_home": 81.2,
-          "pred_away": 68.6,
-          "home_margin": 12.6,
-          "total": 149.7,
-          "home_prior_games": 28,
-          "away_prior_games": 32,
-          "projection_source": "Historical baseline",
-          "comparison": {
-            "home_margin": 6.8,
-            "pred_home": 75.8,
-            "pred_away": 69.0,
-            "home_current_games": 11,
-            "away_current_games": 12,
-            "current_data_through": "2026-12-10",
-            "venue_margin": 3
-          },
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401911710",
-          "date": "2026-12-11",
-          "tipoff_et": "07:00 PM ET",
-          "home_id": "2710",
-          "away_id": "2634",
-          "home": "Western Illinois Leathernecks",
-          "away": "Tennessee State Tigers",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "6:00 PM CT",
-          "venue": "Western Hall",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": true,
-          "pred_home": 70.0,
-          "pred_away": 81.3,
-          "home_margin": -11.3,
-          "total": 151.3,
-          "home_prior_games": 31,
-          "away_prior_games": 33,
-          "projection_source": "Historical baseline",
-          "comparison": {
-            "home_margin": -6.1,
-            "pred_home": 72.4,
-            "pred_away": 78.5,
-            "home_current_games": 12,
-            "away_current_games": 9,
-            "current_data_through": "2026-12-10",
-            "venue_margin": 3
-          },
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401927355",
-          "date": "2026-12-11",
-          "tipoff_et": "07:30 PM ET",
-          "home_id": "2181",
-          "away_id": "2428",
-          "home": "Drake Bulldogs",
-          "away": "North Carolina Central Eagles",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "6:30 PM CT",
-          "venue": "Knapp Center",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": true,
-          "pred_home": 80.5,
-          "pred_away": 70.0,
-          "home_margin": 10.6,
-          "total": 150.5,
-          "home_prior_games": 34,
-          "away_prior_games": 32,
-          "projection_source": "Historical baseline",
-          "comparison": {
-            "home_margin": 5.9,
-            "pred_home": 74.6,
-            "pred_away": 68.7,
-            "home_current_games": 10,
-            "away_current_games": 11,
-            "current_data_through": "2026-12-10",
-            "venue_margin": 3
-          },
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401906856",
-          "date": "2026-12-11",
-          "tipoff_et": "08:00 PM ET",
-          "home_id": "2509",
-          "away_id": "2633",
-          "home": "Purdue Boilermakers",
-          "away": "Tennessee Volunteers",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "7:00 PM CT",
-          "venue": "Mackey Arena",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": true,
-          "pred_home": 75.2,
-          "pred_away": 70.7,
-          "home_margin": 4.6,
-          "total": 145.9,
-          "home_prior_games": 39,
-          "away_prior_games": 37,
-          "projection_source": "Historical baseline",
-          "comparison": {
-            "home_margin": -0.1,
-            "pred_home": 69.8,
-            "pred_away": 69.8,
-            "home_current_games": 11,
-            "away_current_games": 10,
-            "current_data_through": "2026-12-10",
-            "venue_margin": 3
-          },
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401924923",
-          "date": "2026-12-11",
-          "tipoff_et": "08:00 PM ET",
-          "home_id": "36",
-          "away_id": "2751",
-          "home": "Colorado State Rams",
-          "away": "Wyoming Cowboys",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "7:00 PM CT",
-          "venue": "Moby Arena",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": true,
-          "pred_home": 74.7,
-          "pred_away": 71.2,
-          "home_margin": 3.5,
-          "total": 146.0,
-          "home_prior_games": 34,
-          "away_prior_games": 33,
-          "projection_source": "Historical baseline",
-          "comparison": {
-            "home_margin": -3.0,
-            "pred_home": 72.7,
-            "pred_away": 75.7,
-            "home_current_games": 11,
-            "away_current_games": 10,
-            "current_data_through": "2026-12-10",
-            "venue_margin": 3
-          },
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401911402",
-          "date": "2026-12-11",
-          "tipoff_et": "08:00 PM ET",
-          "home_id": "235",
-          "away_id": "2253",
-          "home": "Memphis Tigers",
-          "away": "Grand Canyon Lopes",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "7:00 PM CT",
-          "venue": "FedExForum",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": true,
-          "pred_home": 71.5,
-          "pred_away": 74.1,
-          "home_margin": -2.6,
-          "total": 145.7,
-          "home_prior_games": 32,
-          "away_prior_games": 32,
-          "projection_source": "Historical baseline",
-          "comparison": {
-            "home_margin": 0.2,
-            "pred_home": 79.0,
-            "pred_away": 78.8,
-            "home_current_games": 10,
-            "away_current_games": 10,
-            "current_data_through": "2026-12-10",
-            "venue_margin": 3
-          },
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401909803",
-          "date": "2026-12-11",
-          "tipoff_et": "08:30 PM ET",
-          "home_id": "2306",
-          "away_id": "2724",
-          "home": "Kansas State Wildcats",
-          "away": "Wichita State Shockers",
-          "neutral": true,
-          "completed": false,
-          "tipoff_ct": "7:30 PM CT",
-          "venue": "T-Mobile Center",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": true,
-          "pred_home": 75.5,
-          "pred_away": 81.3,
-          "home_margin": -5.8,
-          "total": 156.8,
-          "home_prior_games": 32,
-          "away_prior_games": 36,
-          "projection_source": "Historical baseline",
-          "comparison": {
-            "home_margin": -10.1,
-            "pred_home": 72.6,
-            "pred_away": 82.6,
-            "home_current_games": 10,
-            "away_current_games": 10,
-            "current_data_through": "2026-12-10",
-            "venue_margin": 0
-          },
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401925016",
-          "date": "2026-12-11",
-          "tipoff_et": "09:30 PM ET",
-          "home_id": "204",
-          "away_id": "2320",
-          "home": "Oregon State Beavers",
-          "away": "Lamar Cardinals",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "8:30 PM CT",
-          "venue": "Gill Coliseum",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": true,
-          "pred_home": 71.2,
-          "pred_away": 68.8,
-          "home_margin": 2.4,
-          "total": 140.0,
-          "home_prior_games": 33,
-          "away_prior_games": 31,
-          "projection_source": "Historical baseline",
-          "comparison": {
-            "home_margin": 2.0,
-            "pred_home": 81.4,
-            "pred_away": 79.5,
-            "home_current_games": 10,
-            "away_current_games": 10,
-            "current_data_through": "2026-12-10",
-            "venue_margin": 3
-          },
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401917566",
-          "date": "2026-12-11",
-          "tipoff_et": "09:30 PM ET",
-          "home_id": "301",
-          "away_id": "2504",
-          "home": "San Diego Toreros",
-          "away": "Prairie View A&M Panthers",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "8:30 PM CT",
-          "venue": "Jenny Craig Pavilion",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": true,
-          "pred_home": 79.7,
-          "pred_away": 75.9,
-          "home_margin": 3.7,
-          "total": 155.6,
-          "home_prior_games": 33,
-          "away_prior_games": 37,
-          "projection_source": "Historical baseline",
-          "comparison": {
-            "home_margin": 8.8,
-            "pred_home": 77.5,
-            "pred_away": 68.6,
-            "home_current_games": 11,
-            "away_current_games": 10,
-            "current_data_through": "2026-12-10",
-            "venue_margin": 3
-          },
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401927391",
-          "date": "2026-12-11",
-          "tipoff_et": "10:00 PM ET",
-          "home_id": "300",
-          "away_id": "2460",
-          "home": "UC Irvine Anteaters",
-          "away": "Northern Iowa Panthers",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "9:00 PM CT",
-          "venue": "Bren Events Center",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": true,
-          "pred_home": 65.4,
-          "pred_away": 64.1,
-          "home_margin": 1.3,
-          "total": 129.5,
-          "home_prior_games": 35,
-          "away_prior_games": 36,
-          "projection_source": "Historical baseline",
-          "comparison": {
-            "home_margin": 8.2,
-            "pred_home": 78.3,
-            "pred_away": 70.1,
-            "home_current_games": 9,
-            "away_current_games": 11,
-            "current_data_through": "2026-12-10",
-            "venue_margin": 3
-          },
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401925883",
-          "date": "2026-12-11",
-          "tipoff_et": "10:00 PM ET",
-          "home_id": "21",
-          "away_id": "147",
-          "home": "San Diego State Aztecs",
-          "away": "Montana State Bobcats",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "9:00 PM CT",
-          "venue": "Viejas Arena",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": true,
-          "pred_home": 76.8,
-          "pred_away": 70.4,
-          "home_margin": 6.4,
-          "total": 147.2,
-          "home_prior_games": 33,
-          "away_prior_games": 32,
-          "projection_source": "Historical baseline",
-          "comparison": {
-            "home_margin": 4.4,
-            "pred_home": 77.2,
-            "pred_away": 72.7,
-            "home_current_games": 9,
-            "away_current_games": 10,
-            "current_data_through": "2026-12-10",
-            "venue_margin": 3
-          },
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        }
-      ]
-    },
     "2026-12-12": {
       "day": "2026-12-12",
       "games": [
@@ -671,11 +28,11 @@
           "projection_source": "Historical baseline",
           "comparison": {
             "home_margin": 9.8,
-            "pred_home": 82.4,
+            "pred_home": 82.5,
             "pred_away": 72.6,
             "home_current_games": 10,
             "away_current_games": 11,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 0
           },
           "home_ats": {
@@ -715,7 +72,7 @@
             "pred_away": 74.3,
             "home_current_games": 11,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -750,12 +107,12 @@
           "away_prior_games": 33,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": -0.9,
+            "home_margin": -0.8,
             "pred_home": 72.4,
-            "pred_away": 73.3,
+            "pred_away": 73.2,
             "home_current_games": 10,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 0
           },
           "home_ats": {
@@ -795,7 +152,7 @@
             "pred_away": 71.9,
             "home_current_games": 11,
             "away_current_games": 11,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -832,10 +189,10 @@
           "comparison": {
             "home_margin": 1.3,
             "pred_home": 79.1,
-            "pred_away": 77.8,
+            "pred_away": 77.7,
             "home_current_games": 10,
             "away_current_games": 9,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -875,7 +232,7 @@
             "pred_away": 64.8,
             "home_current_games": 10,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -910,12 +267,12 @@
           "away_prior_games": 34,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": 3.8,
+            "home_margin": 3.9,
             "pred_home": 74.4,
-            "pred_away": 70.6,
+            "pred_away": 70.5,
             "home_current_games": 11,
             "away_current_games": 9,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -950,12 +307,12 @@
           "away_prior_games": 10,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": 34.9,
+            "home_margin": 34.8,
             "pred_home": 104.5,
             "pred_away": 69.6,
             "home_current_games": 12,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -995,7 +352,7 @@
             "pred_away": 73.3,
             "home_current_games": 13,
             "away_current_games": 11,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -1030,12 +387,12 @@
           "away_prior_games": 33,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": 3.1,
-            "pred_home": 70.6,
+            "home_margin": 3.2,
+            "pred_home": 70.5,
             "pred_away": 67.4,
             "home_current_games": 10,
             "away_current_games": 13,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -1075,7 +432,7 @@
             "pred_away": 74.0,
             "home_current_games": 12,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -1110,12 +467,12 @@
           "away_prior_games": 29,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": -4.9,
+            "home_margin": -5.0,
             "pred_home": 69.6,
-            "pred_away": 74.5,
+            "pred_away": 74.6,
             "home_current_games": 11,
             "away_current_games": 12,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -1150,12 +507,12 @@
           "away_prior_games": 34,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": -3.1,
+            "home_margin": -3.3,
             "pred_home": 74.7,
-            "pred_away": 77.8,
+            "pred_away": 78.0,
             "home_current_games": 10,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -1192,10 +549,10 @@
           "comparison": {
             "home_margin": 5.6,
             "pred_home": 79.9,
-            "pred_away": 74.4,
+            "pred_away": 74.3,
             "home_current_games": 11,
             "away_current_games": 8,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 0
           },
           "home_ats": {
@@ -1235,7 +592,7 @@
             "pred_away": 73.6,
             "home_current_games": 11,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 0
           },
           "home_ats": {
@@ -1271,11 +628,11 @@
           "projection_source": "Historical baseline",
           "comparison": {
             "home_margin": 18.9,
-            "pred_home": 92.3,
+            "pred_home": 92.4,
             "pred_away": 73.5,
             "home_current_games": 10,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -1311,11 +668,11 @@
           "projection_source": "Historical baseline",
           "comparison": {
             "home_margin": 13.4,
-            "pred_home": 76.2,
-            "pred_away": 62.8,
+            "pred_home": 76.1,
+            "pred_away": 62.7,
             "home_current_games": 10,
             "away_current_games": 11,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -1352,10 +709,10 @@
           "comparison": {
             "home_margin": 17.4,
             "pred_home": 85.1,
-            "pred_away": 67.6,
+            "pred_away": 67.7,
             "home_current_games": 10,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -1390,12 +747,12 @@
           "away_prior_games": 32,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": 14.8,
-            "pred_home": 83.5,
-            "pred_away": 68.6,
+            "home_margin": 14.9,
+            "pred_home": 83.4,
+            "pred_away": 68.5,
             "home_current_games": 9,
             "away_current_games": 12,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 0
           },
           "home_ats": {
@@ -1435,7 +792,7 @@
             "pred_away": 76.9,
             "home_current_games": 10,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 0
           },
           "home_ats": {
@@ -1470,12 +827,12 @@
           "away_prior_games": 32,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": 10.0,
+            "home_margin": 10.1,
             "pred_home": 77.2,
             "pred_away": 67.1,
             "home_current_games": 10,
             "away_current_games": 11,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -1515,7 +872,7 @@
             "pred_away": 71.3,
             "home_current_games": 10,
             "away_current_games": 11,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -1578,10 +935,10 @@
           "comparison": {
             "home_margin": 5.9,
             "pred_home": 81.0,
-            "pred_away": 75.2,
+            "pred_away": 75.1,
             "home_current_games": 14,
             "away_current_games": 11,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -1621,7 +978,7 @@
             "pred_away": 77.0,
             "home_current_games": 11,
             "away_current_games": 11,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -1661,7 +1018,7 @@
             "pred_away": 72.4,
             "home_current_games": 11,
             "away_current_games": 11,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -1701,7 +1058,7 @@
             "pred_away": 74.1,
             "home_current_games": 11,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -1741,7 +1098,7 @@
             "pred_away": 67.1,
             "home_current_games": 12,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -1776,12 +1133,12 @@
           "away_prior_games": 32,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": -1.9,
+            "home_margin": -2.0,
             "pred_home": 73.7,
-            "pred_away": 75.6,
+            "pred_away": 75.7,
             "home_current_games": 11,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -1821,7 +1178,7 @@
             "pred_away": 70.1,
             "home_current_games": 10,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -1861,7 +1218,7 @@
             "pred_away": 72.0,
             "home_current_games": 10,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -1901,7 +1258,7 @@
             "pred_away": 72.6,
             "home_current_games": 9,
             "away_current_games": 11,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -1938,10 +1295,10 @@
           "comparison": {
             "home_margin": 3.2,
             "pred_home": 85.3,
-            "pred_away": 82.1,
+            "pred_away": 82.0,
             "home_current_games": 10,
             "away_current_games": 12,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -1976,12 +1333,12 @@
           "away_prior_games": 33,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": 5.8,
+            "home_margin": 5.9,
             "pred_home": 80.4,
             "pred_away": 74.5,
             "home_current_games": 10,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -2017,11 +1374,11 @@
           "projection_source": "Historical baseline",
           "comparison": {
             "home_margin": -3.9,
-            "pred_home": 76.9,
-            "pred_away": 80.8,
+            "pred_home": 76.8,
+            "pred_away": 80.7,
             "home_current_games": 10,
             "away_current_games": 9,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 0
           },
           "home_ats": {
@@ -2061,7 +1418,7 @@
             "pred_away": 75.4,
             "home_current_games": 12,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -2096,12 +1453,12 @@
           "away_prior_games": 35,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": -6.2,
-            "pred_home": 72.2,
-            "pred_away": 78.4,
+            "home_margin": -6.1,
+            "pred_home": 72.3,
+            "pred_away": 78.3,
             "home_current_games": 10,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 0
           },
           "home_ats": {
@@ -2141,7 +1498,7 @@
             "pred_away": 70.9,
             "home_current_games": 11,
             "away_current_games": 9,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -2181,7 +1538,7 @@
             "pred_away": 64.1,
             "home_current_games": 9,
             "away_current_games": 9,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -2216,12 +1573,12 @@
           "away_prior_games": 35,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": -5.0,
+            "home_margin": -4.9,
             "pred_home": 71.5,
-            "pred_away": 76.5,
+            "pred_away": 76.4,
             "home_current_games": 11,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -2261,7 +1618,7 @@
             "pred_away": 67.3,
             "home_current_games": 12,
             "away_current_games": 11,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -2296,12 +1653,12 @@
           "away_prior_games": 31,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": 25.5,
+            "home_margin": 25.6,
             "pred_home": 86.0,
             "pred_away": 60.4,
             "home_current_games": 10,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -2362,12 +1719,12 @@
           "away_prior_games": 32,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": 5.5,
-            "pred_home": 86.0,
-            "pred_away": 80.6,
+            "home_margin": 5.6,
+            "pred_home": 86.1,
+            "pred_away": 80.5,
             "home_current_games": 14,
             "away_current_games": 11,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -2402,12 +1759,12 @@
           "away_prior_games": 32,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": 13.6,
-            "pred_home": 80.0,
+            "home_margin": 13.5,
+            "pred_home": 79.9,
             "pred_away": 66.4,
             "home_current_games": 10,
             "away_current_games": 12,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -2443,11 +1800,11 @@
           "projection_source": "Historical baseline",
           "comparison": {
             "home_margin": 6.8,
-            "pred_home": 78.1,
+            "pred_home": 78.0,
             "pred_away": 71.2,
             "home_current_games": 11,
             "away_current_games": 9,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -2482,12 +1839,12 @@
           "away_prior_games": 33,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": 3.0,
+            "home_margin": 3.1,
             "pred_home": 84.4,
-            "pred_away": 81.4,
+            "pred_away": 81.3,
             "home_current_games": 10,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 0
           },
           "home_ats": {
@@ -2522,12 +1879,12 @@
           "away_prior_games": 37,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": -5.4,
+            "home_margin": -5.3,
             "pred_home": 80.2,
-            "pred_away": 85.6,
+            "pred_away": 85.5,
             "home_current_games": 10,
             "away_current_games": 11,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 0
           },
           "home_ats": {
@@ -2563,11 +1920,11 @@
           "projection_source": "Historical baseline",
           "comparison": {
             "home_margin": 0.3,
-            "pred_home": 78.6,
+            "pred_home": 78.7,
             "pred_away": 78.3,
             "home_current_games": 10,
             "away_current_games": 12,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 0
           },
           "home_ats": {
@@ -2602,12 +1959,12 @@
           "away_prior_games": 35,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": 1.3,
+            "home_margin": 1.4,
             "pred_home": 77.8,
             "pred_away": 76.5,
             "home_current_games": 10,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -2642,12 +1999,12 @@
           "away_prior_games": 32,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": 4.2,
+            "home_margin": 4.3,
             "pred_home": 76.7,
             "pred_away": 72.5,
             "home_current_games": 10,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -2684,10 +2041,10 @@
           "comparison": {
             "home_margin": 2.2,
             "pred_home": 69.9,
-            "pred_away": 67.7,
+            "pred_away": 67.8,
             "home_current_games": 10,
             "away_current_games": 13,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -2727,7 +2084,7 @@
             "pred_away": 72.0,
             "home_current_games": 11,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -2762,12 +2119,12 @@
           "away_prior_games": 32,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": 11.8,
+            "home_margin": 11.9,
             "pred_home": 76.2,
             "pred_away": 64.3,
             "home_current_games": 11,
             "away_current_games": 12,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -2807,7 +2164,7 @@
             "pred_away": 71.9,
             "home_current_games": 11,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -2847,7 +2204,7 @@
             "pred_away": 67.7,
             "home_current_games": 9,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -2882,12 +2239,12 @@
           "away_prior_games": 34,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": 9.6,
+            "home_margin": 9.5,
             "pred_home": 88.1,
-            "pred_away": 78.5,
+            "pred_away": 78.6,
             "home_current_games": 10,
             "away_current_games": 9,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -2950,10 +2307,10 @@
           "comparison": {
             "home_margin": 9.9,
             "pred_home": 80.7,
-            "pred_away": 70.9,
+            "pred_away": 70.8,
             "home_current_games": 11,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -2989,11 +2346,11 @@
           "projection_source": "Historical baseline",
           "comparison": {
             "home_margin": 1.3,
-            "pred_home": 76.1,
+            "pred_home": 76.0,
             "pred_away": 74.8,
             "home_current_games": 11,
             "away_current_games": 11,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -3028,12 +2385,12 @@
           "away_prior_games": 31,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": 3.5,
+            "home_margin": 3.4,
             "pred_home": 79.0,
             "pred_away": 75.5,
             "home_current_games": 12,
             "away_current_games": 13,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -3068,12 +2425,12 @@
           "away_prior_games": 33,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": 1.9,
-            "pred_home": 73.2,
-            "pred_away": 71.4,
+            "home_margin": 1.8,
+            "pred_home": 73.3,
+            "pred_away": 71.5,
             "home_current_games": 9,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -3113,7 +2470,7 @@
             "pred_away": 70.5,
             "home_current_games": 10,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -3150,10 +2507,10 @@
           "comparison": {
             "home_margin": 1.0,
             "pred_home": 72.8,
-            "pred_away": 71.8,
+            "pred_away": 71.9,
             "home_current_games": 11,
             "away_current_games": 11,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -3214,12 +2571,12 @@
           "away_prior_games": 34,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": -4.2,
+            "home_margin": -4.3,
             "pred_home": 79.5,
             "pred_away": 83.8,
             "home_current_games": 12,
             "away_current_games": 11,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -3259,7 +2616,7 @@
             "pred_away": 70.4,
             "home_current_games": 11,
             "away_current_games": 9,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -3295,11 +2652,11 @@
           "projection_source": "Historical baseline",
           "comparison": {
             "home_margin": 11.2,
-            "pred_home": 77.8,
-            "pred_away": 66.6,
+            "pred_home": 77.9,
+            "pred_away": 66.7,
             "home_current_games": 9,
             "away_current_games": 12,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -3334,12 +2691,12 @@
           "away_prior_games": 35,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": -1.0,
-            "pred_home": 75.6,
+            "home_margin": -1.1,
+            "pred_home": 75.5,
             "pred_away": 76.6,
             "home_current_games": 10,
             "away_current_games": 11,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 0
           },
           "home_ats": {
@@ -3379,7 +2736,7 @@
             "pred_away": 73.6,
             "home_current_games": 11,
             "away_current_games": 11,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -3414,12 +2771,12 @@
           "away_prior_games": 34,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": 0.4,
+            "home_margin": 0.3,
             "pred_home": 75.2,
-            "pred_away": 74.8,
+            "pred_away": 74.9,
             "home_current_games": 8,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -3480,12 +2837,12 @@
           "away_prior_games": 32,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": 6.1,
-            "pred_home": 79.8,
-            "pred_away": 73.8,
+            "home_margin": 6.2,
+            "pred_home": 79.9,
+            "pred_away": 73.7,
             "home_current_games": 11,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -3525,7 +2882,7 @@
             "pred_away": 75.4,
             "home_current_games": 11,
             "away_current_games": 9,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -3562,10 +2919,10 @@
           "comparison": {
             "home_margin": 1.2,
             "pred_home": 79.7,
-            "pred_away": 78.5,
+            "pred_away": 78.6,
             "home_current_games": 8,
             "away_current_games": 12,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -3600,12 +2957,12 @@
           "away_prior_games": 32,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": 4.1,
-            "pred_home": 76.6,
+            "home_margin": 3.9,
+            "pred_home": 76.4,
             "pred_away": 72.5,
             "home_current_games": 10,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -3640,12 +2997,12 @@
           "away_prior_games": 32,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": 6.8,
+            "home_margin": 6.9,
             "pred_home": 75.9,
-            "pred_away": 69.0,
+            "pred_away": 69.1,
             "home_current_games": 11,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -3661,10 +3018,10 @@
           "id": "401921690",
           "date": "2026-12-12",
           "tipoff_et": "07:00 PM ET",
-          "home_id": "142",
-          "away_id": "158",
-          "home": "Missouri Tigers",
-          "away": "Nebraska Cornhuskers",
+          "home_id": "158",
+          "away_id": "142",
+          "home": "Nebraska Cornhuskers",
+          "away": "Missouri Tigers",
           "neutral": true,
           "completed": false,
           "tipoff_ct": "6:00 PM CT",
@@ -3672,20 +3029,20 @@
           "schedule_status": "Scheduled",
           "inactive": false,
           "projection_available": true,
-          "pred_home": 69.4,
-          "pred_away": 75.8,
-          "home_margin": -6.4,
+          "pred_home": 75.8,
+          "pred_away": 69.4,
+          "home_margin": 6.4,
           "total": 145.2,
-          "home_prior_games": 33,
-          "away_prior_games": 35,
+          "home_prior_games": 35,
+          "away_prior_games": 33,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": -3.4,
-            "pred_home": 74.2,
-            "pred_away": 77.6,
+            "home_margin": 3.4,
+            "pred_home": 77.6,
+            "pred_away": 74.2,
             "home_current_games": 10,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 0
           },
           "home_ats": {
@@ -3720,12 +3077,12 @@
           "away_prior_games": 32,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": -0.5,
+            "home_margin": -0.4,
             "pred_home": 78.2,
-            "pred_away": 78.6,
+            "pred_away": 78.7,
             "home_current_games": 10,
             "away_current_games": 9,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -3786,12 +3143,12 @@
           "away_prior_games": 35,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": -3.4,
-            "pred_home": 78.8,
+            "home_margin": -3.5,
+            "pred_home": 78.7,
             "pred_away": 82.2,
             "home_current_games": 12,
             "away_current_games": 11,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -3854,10 +3211,10 @@
           "comparison": {
             "home_margin": -3.0,
             "pred_home": 68.4,
-            "pred_away": 71.4,
+            "pred_away": 71.5,
             "home_current_games": 11,
             "away_current_games": 11,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -3892,53 +3249,13 @@
           "away_prior_games": 32,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": 6.0,
+            "home_margin": 6.1,
             "pred_home": 79.4,
             "pred_away": 73.4,
             "home_current_games": 10,
             "away_current_games": 11,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
-          },
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401917570",
-          "date": "2026-12-12",
-          "tipoff_et": "07:00 PM ET",
-          "home_id": "93",
-          "away_id": "2541",
-          "home": "Murray State Racers",
-          "away": "Santa Clara Broncos",
-          "neutral": true,
-          "completed": false,
-          "tipoff_ct": "6:00 PM CT",
-          "venue": "Lee's Family Forum",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": true,
-          "pred_home": 80.6,
-          "pred_away": 87.4,
-          "home_margin": -6.8,
-          "total": 168.0,
-          "home_prior_games": 33,
-          "away_prior_games": 35,
-          "projection_source": "Historical baseline",
-          "comparison": {
-            "home_margin": 1.8,
-            "pred_home": 81.5,
-            "pred_away": 79.8,
-            "home_current_games": 11,
-            "away_current_games": 11,
-            "current_data_through": "2026-12-10",
-            "venue_margin": 0
           },
           "home_ats": {
             "season": null,
@@ -3972,12 +3289,12 @@
           "away_prior_games": 34,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": -2.5,
+            "home_margin": -2.6,
             "pred_home": 76.4,
-            "pred_away": 78.9,
+            "pred_away": 79.0,
             "home_current_games": 10,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -4012,12 +3329,12 @@
           "away_prior_games": 33,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": 7.4,
-            "pred_home": 77.0,
+            "home_margin": 7.3,
+            "pred_home": 76.9,
             "pred_away": 69.6,
             "home_current_games": 10,
             "away_current_games": 9,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -4057,7 +3374,7 @@
             "pred_away": 65.0,
             "home_current_games": 10,
             "away_current_games": 11,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -4092,12 +3409,12 @@
           "away_prior_games": 35,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": 0.7,
+            "home_margin": 0.6,
             "pred_home": 74.4,
-            "pred_away": 73.8,
+            "pred_away": 73.7,
             "home_current_games": 9,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -4134,10 +3451,10 @@
           "comparison": {
             "home_margin": 5.1,
             "pred_home": 73.6,
-            "pred_away": 68.5,
+            "pred_away": 68.6,
             "home_current_games": 9,
             "away_current_games": 12,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 0
           },
           "home_ats": {
@@ -4177,7 +3494,7 @@
             "pred_away": 72.0,
             "home_current_games": 10,
             "away_current_games": 11,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -4212,12 +3529,12 @@
           "away_prior_games": 32,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": -3.0,
-            "pred_home": 74.3,
+            "home_margin": -3.1,
+            "pred_home": 74.2,
             "pred_away": 77.3,
             "home_current_games": 10,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -4309,7 +3626,7 @@
             "pred_away": 76.9,
             "home_current_games": 10,
             "away_current_games": 12,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -4344,12 +3661,12 @@
           "away_prior_games": 34,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": 0.9,
+            "home_margin": 1.0,
             "pred_home": 75.8,
             "pred_away": 74.8,
             "home_current_games": 9,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -4415,7 +3732,7 @@
             "pred_away": 75.6,
             "home_current_games": 10,
             "away_current_games": 11,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -4455,7 +3772,7 @@
             "pred_away": 79.6,
             "home_current_games": 9,
             "away_current_games": 12,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -4495,7 +3812,7 @@
             "pred_away": 73.0,
             "home_current_games": 10,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -4530,12 +3847,12 @@
           "away_prior_games": 35,
           "projection_source": "Historical baseline",
           "comparison": {
-            "home_margin": -2.9,
-            "pred_home": 77.6,
+            "home_margin": -3.0,
+            "pred_home": 77.7,
             "pred_away": 80.6,
             "home_current_games": 10,
             "away_current_games": 10,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
@@ -4575,7 +3892,1374 @@
             "pred_away": 66.2,
             "home_current_games": 9,
             "away_current_games": 11,
-            "current_data_through": "2026-12-10",
+            "current_data_through": "2026-12-11",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401917570",
+          "date": "2026-12-12",
+          "tipoff_et": "11:59 PM ET",
+          "home_id": "93",
+          "away_id": "2541",
+          "home": "Murray State Racers",
+          "away": "Santa Clara Broncos",
+          "neutral": true,
+          "completed": false,
+          "tipoff_ct": "10:59 PM CT",
+          "venue": "Lee's Family Forum",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 80.6,
+          "pred_away": 87.4,
+          "home_margin": -6.8,
+          "total": 168.0,
+          "home_prior_games": 33,
+          "away_prior_games": 35,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": 1.9,
+            "pred_home": 81.7,
+            "pred_away": 79.8,
+            "home_current_games": 11,
+            "away_current_games": 11,
+            "current_data_through": "2026-12-11",
+            "venue_margin": 0
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        }
+      ]
+    },
+    "2026-12-13": {
+      "day": "2026-12-13",
+      "games": [
+        {
+          "id": "401920432",
+          "date": "2026-12-13",
+          "tipoff_et": "12:00 PM ET",
+          "home_id": "258",
+          "away_id": "2717",
+          "home": "Virginia Cavaliers",
+          "away": "Western Carolina Catamounts",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "11:00 AM CT",
+          "venue": "John Paul Jones Arena",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 83.5,
+          "pred_away": 68.7,
+          "home_margin": 14.8,
+          "total": 152.3,
+          "home_prior_games": 36,
+          "away_prior_games": 31,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": 7.8,
+            "pred_home": 79.8,
+            "pred_away": 72.0,
+            "home_current_games": 11,
+            "away_current_games": 11,
+            "current_data_through": "2026-12-11",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401922214",
+          "date": "2026-12-13",
+          "tipoff_et": "12:00 PM ET",
+          "home_id": "526",
+          "away_id": "2016",
+          "home": "Florida Gulf Coast Eagles",
+          "away": "Alcorn State Braves",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "11:00 AM CT",
+          "venue": "Alico Arena",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 82.0,
+          "pred_away": 66.4,
+          "home_margin": 15.5,
+          "total": 148.4,
+          "home_prior_games": 34,
+          "away_prior_games": 32,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": 20.9,
+            "pred_home": 87.6,
+            "pred_away": 66.7,
+            "home_current_games": 11,
+            "away_current_games": 10,
+            "current_data_through": "2026-12-11",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401921246",
+          "date": "2026-12-13",
+          "tipoff_et": "01:00 PM ET",
+          "home_id": "2697",
+          "away_id": "2426",
+          "home": "West Florida Argonauts",
+          "away": "Navy Midshipmen",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "12:00 PM CT",
+          "venue": "UWF Field House",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": false,
+          "reason": "Historical baseline unavailable: prior-season coverage required.",
+          "comparison": {
+            "home_margin": 10.9,
+            "pred_home": 77.0,
+            "pred_away": 66.1,
+            "home_current_games": 11,
+            "away_current_games": 12,
+            "current_data_through": "2026-12-11",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401920386",
+          "date": "2026-12-13",
+          "tipoff_et": "01:00 PM ET",
+          "home_id": "259",
+          "away_id": "2515",
+          "home": "Virginia Tech Hokies",
+          "away": "Radford Highlanders",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "12:00 PM CT",
+          "venue": "Cassell Coliseum",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 84.1,
+          "pred_away": 75.6,
+          "home_margin": 8.5,
+          "total": 159.7,
+          "home_prior_games": 32,
+          "away_prior_games": 32,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": 6.2,
+            "pred_home": 79.3,
+            "pred_away": 73.1,
+            "home_current_games": 11,
+            "away_current_games": 11,
+            "current_data_through": "2026-12-11",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401918983",
+          "date": "2026-12-13",
+          "tipoff_et": "01:00 PM ET",
+          "home_id": "2026",
+          "away_id": "151",
+          "home": "App State Mountaineers",
+          "away": "East Carolina Pirates",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "12:00 PM CT",
+          "venue": "Holmes Convocation Center",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 74.4,
+          "pred_away": 64.5,
+          "home_margin": 9.9,
+          "total": 138.9,
+          "home_prior_games": 32,
+          "away_prior_games": 31,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": 7.4,
+            "pred_home": 74.8,
+            "pred_away": 67.4,
+            "home_current_games": 11,
+            "away_current_games": 11,
+            "current_data_through": "2026-12-11",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401921136",
+          "date": "2026-12-13",
+          "tipoff_et": "02:00 PM ET",
+          "home_id": "2641",
+          "away_id": "30",
+          "home": "Texas Tech Red Raiders",
+          "away": "USC Trojans",
+          "neutral": true,
+          "completed": false,
+          "tipoff_ct": "1:00 PM CT",
+          "venue": "Ariat Arena",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 82.1,
+          "pred_away": 73.9,
+          "home_margin": 8.2,
+          "total": 156.0,
+          "home_prior_games": 34,
+          "away_prior_games": 32,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": 0.4,
+            "pred_home": 71.6,
+            "pred_away": 71.1,
+            "home_current_games": 9,
+            "away_current_games": 11,
+            "current_data_through": "2026-12-11",
+            "venue_margin": 0
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401928837",
+          "date": "2026-12-13",
+          "tipoff_et": "02:00 PM ET",
+          "home_id": "2006",
+          "away_id": "341",
+          "home": "Akron Zips",
+          "away": "Frostburg State Bobcats",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "1:00 PM CT",
+          "venue": "James A. Rhodes Arena",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": false,
+          "reason": "Historical baseline unavailable: prior-season coverage required.",
+          "comparison_reason": "Insufficient current-season rating data",
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401926832",
+          "date": "2026-12-13",
+          "tipoff_et": "02:00 PM ET",
+          "home_id": "2523",
+          "away_id": "2405",
+          "home": "Robert Morris Colonials",
+          "away": "Monmouth Hawks",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "1:00 PM CT",
+          "venue": "UPMC Events Center",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 74.7,
+          "pred_away": 69.3,
+          "home_margin": 5.4,
+          "total": 144.0,
+          "home_prior_games": 33,
+          "away_prior_games": 34,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": 2.5,
+            "pred_home": 70.9,
+            "pred_away": 68.3,
+            "home_current_games": 11,
+            "away_current_games": 10,
+            "current_data_through": "2026-12-11",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401924847",
+          "date": "2026-12-13",
+          "tipoff_et": "02:00 PM ET",
+          "home_id": "315",
+          "away_id": "2365",
+          "home": "Niagara Purple Eagles",
+          "away": "Mansfield Mountaineers",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "1:00 PM CT",
+          "venue": "Gallagher Center",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": false,
+          "reason": "Historical baseline unavailable: prior-season coverage required.",
+          "comparison_reason": "Insufficient current-season rating data",
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401921171",
+          "date": "2026-12-13",
+          "tipoff_et": "02:00 PM ET",
+          "home_id": "325",
+          "away_id": "478",
+          "home": "Cleveland State Vikings",
+          "away": "Penn State Altoona Nittany Lions",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "1:00 PM CT",
+          "venue": "Wolstein Center",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": false,
+          "reason": "Historical baseline unavailable: prior-season coverage required.",
+          "comparison_reason": "Insufficient current-season rating data",
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401912218",
+          "date": "2026-12-13",
+          "tipoff_et": "02:00 PM ET",
+          "home_id": "2379",
+          "away_id": "44",
+          "home": "Maryland Eastern Shore Hawks",
+          "away": "American University Eagles",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "1:00 PM CT",
+          "venue": "Hytche Center",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 65.9,
+          "pred_away": 70.9,
+          "home_margin": -5.0,
+          "total": 136.7,
+          "home_prior_games": 32,
+          "away_prior_games": 32,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": -4.5,
+            "pred_home": 65.9,
+            "pred_away": 70.4,
+            "home_current_games": 13,
+            "away_current_games": 12,
+            "current_data_through": "2026-12-11",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401906787",
+          "date": "2026-12-13",
+          "tipoff_et": "02:00 PM ET",
+          "home_id": "61",
+          "away_id": "2010",
+          "home": "Georgia Bulldogs",
+          "away": "Alabama A&M Bulldogs",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "1:00 PM CT",
+          "venue": "Stegeman Coliseum",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 88.8,
+          "pred_away": 70.1,
+          "home_margin": 18.7,
+          "total": 159.0,
+          "home_prior_games": 33,
+          "away_prior_games": 33,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": 8.3,
+            "pred_home": 80.7,
+            "pred_away": 72.5,
+            "home_current_games": 10,
+            "away_current_games": 9,
+            "current_data_through": "2026-12-11",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401929448",
+          "date": "2026-12-13",
+          "tipoff_et": "03:00 PM ET",
+          "home_id": "324",
+          "away_id": "108942",
+          "home": "Coastal Carolina Chanticleers",
+          "away": "Carolina University Bruins",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "2:00 PM CT",
+          "venue": "The HTC Center",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": false,
+          "reason": "Historical baseline unavailable: prior-season coverage required.",
+          "comparison_reason": "Insufficient current-season rating data",
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401925824",
+          "date": "2026-12-13",
+          "tipoff_et": "03:00 PM ET",
+          "home_id": "2429",
+          "away_id": "2304",
+          "home": "Charlotte 49ers",
+          "away": "Johnson C. Smith Golden Bulls",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "2:00 PM CT",
+          "venue": "Halton Arena",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": false,
+          "reason": "Historical baseline unavailable: prior-season coverage required.",
+          "comparison_reason": "Insufficient current-season rating data",
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401925053",
+          "date": "2026-12-13",
+          "tipoff_et": "03:00 PM ET",
+          "home_id": "2755",
+          "away_id": "2443",
+          "home": "Grambling Tigers",
+          "away": "LSU New Orleans Privateers",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "2:00 PM CT",
+          "venue": "Fredrick C. Hobdy Assembly Center",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 74.0,
+          "pred_away": 72.9,
+          "home_margin": 1.1,
+          "total": 146.9,
+          "home_prior_games": 33,
+          "away_prior_games": 33,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": 8.1,
+            "pred_home": 81.2,
+            "pred_away": 73.1,
+            "home_current_games": 10,
+            "away_current_games": 10,
+            "current_data_through": "2026-12-11",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401921769",
+          "date": "2026-12-13",
+          "tipoff_et": "03:00 PM ET",
+          "home_id": "277",
+          "away_id": "2154",
+          "home": "West Virginia Mountaineers",
+          "away": "Coppin State Eagles",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "2:00 PM CT",
+          "venue": "Hope Coliseum",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 79.7,
+          "pred_away": 56.9,
+          "home_margin": 22.8,
+          "total": 136.6,
+          "home_prior_games": 35,
+          "away_prior_games": 31,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": 17.7,
+            "pred_home": 77.8,
+            "pred_away": 60.1,
+            "home_current_games": 10,
+            "away_current_games": 12,
+            "current_data_through": "2026-12-11",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401917972",
+          "date": "2026-12-13",
+          "tipoff_et": "03:00 PM ET",
+          "home_id": "254",
+          "away_id": "2000",
+          "home": "Utah Utes",
+          "away": "Abilene Christian Wildcats",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "2:00 PM CT",
+          "venue": "Jon M. Huntsman Center",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 74.9,
+          "pred_away": 71.1,
+          "home_margin": 3.8,
+          "total": 146.0,
+          "home_prior_games": 32,
+          "away_prior_games": 33,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": -2.0,
+            "pred_home": 71.7,
+            "pred_away": 73.7,
+            "home_current_games": 9,
+            "away_current_games": 11,
+            "current_data_through": "2026-12-11",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401921705",
+          "date": "2026-12-13",
+          "tipoff_et": "03:30 PM ET",
+          "home_id": "248",
+          "away_id": "99",
+          "home": "Houston Cougars",
+          "away": "LSU Tigers",
+          "neutral": true,
+          "completed": false,
+          "tipoff_ct": "2:30 PM CT",
+          "venue": "Toyota Center (Houston)",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 77.8,
+          "pred_away": 67.2,
+          "home_margin": 10.6,
+          "total": 145.0,
+          "home_prior_games": 37,
+          "away_prior_games": 32,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": 5.4,
+            "pred_home": 77.8,
+            "pred_away": 72.4,
+            "home_current_games": 11,
+            "away_current_games": 10,
+            "current_data_through": "2026-12-11",
+            "venue_margin": 0
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401928846",
+          "date": "2026-12-13",
+          "tipoff_et": "04:00 PM ET",
+          "home_id": "195",
+          "away_id": "134939",
+          "home": "Ohio Bobcats",
+          "away": "Kent State Tuscarawas Golden Eagles",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "3:00 PM CT",
+          "venue": "Convocation Center (OH)",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": false,
+          "reason": "Historical baseline unavailable: prior-season coverage required.",
+          "comparison_reason": "Insufficient current-season rating data",
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401928805",
+          "date": "2026-12-13",
+          "tipoff_et": "04:00 PM ET",
+          "home_id": "2174",
+          "away_id": "128438",
+          "home": "Detroit Mercy Titans",
+          "away": "Cleary University Cougars",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "3:00 PM CT",
+          "venue": "Calihan Hall",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": false,
+          "reason": "Historical baseline unavailable: prior-season coverage required.",
+          "comparison_reason": "Insufficient current-season rating data",
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401926149",
+          "date": "2026-12-13",
+          "tipoff_et": "04:00 PM ET",
+          "home_id": "2565",
+          "away_id": "2880",
+          "home": "SIU Edwardsville Cougars",
+          "away": "Missouri Baptist Spartans",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "3:00 PM CT",
+          "venue": "First Community Arena",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": false,
+          "reason": "Historical baseline unavailable: prior-season coverage required.",
+          "comparison_reason": "Insufficient current-season rating data",
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401920873",
+          "date": "2026-12-13",
+          "tipoff_et": "04:00 PM ET",
+          "home_id": "2885",
+          "away_id": "2182",
+          "home": "NJIT Highlanders",
+          "away": "Drexel Dragons",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "3:00 PM CT",
+          "venue": "Joel & Diane Bloom Wellness and Events Center",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 65.5,
+          "pred_away": 68.6,
+          "home_margin": -3.1,
+          "total": 134.1,
+          "home_prior_games": 33,
+          "away_prior_games": 33,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": -3.8,
+            "pred_home": 67.8,
+            "pred_away": 71.6,
+            "home_current_games": 13,
+            "away_current_games": 9,
+            "current_data_through": "2026-12-11",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401920801",
+          "date": "2026-12-13",
+          "tipoff_et": "04:00 PM ET",
+          "home_id": "2",
+          "away_id": "2011",
+          "home": "Auburn Tigers",
+          "away": "Alabama State Hornets",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "3:00 PM CT",
+          "venue": "Neville Arena",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 88.1,
+          "pred_away": 69.4,
+          "home_margin": 18.7,
+          "total": 157.5,
+          "home_prior_games": 38,
+          "away_prior_games": 32,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": 19.4,
+            "pred_home": 83.3,
+            "pred_away": 63.8,
+            "home_current_games": 9,
+            "away_current_games": 10,
+            "current_data_through": "2026-12-11",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401920712",
+          "date": "2026-12-13",
+          "tipoff_et": "04:00 PM ET",
+          "home_id": "2198",
+          "away_id": "288",
+          "home": "Eastern Kentucky Colonels",
+          "away": "Lipscomb Bisons",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "3:00 PM CT",
+          "venue": "Baptist Health Arena",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 79.4,
+          "pred_away": 80.5,
+          "home_margin": -1.1,
+          "total": 159.9,
+          "home_prior_games": 32,
+          "away_prior_games": 32,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": 7.0,
+            "pred_home": 82.0,
+            "pred_away": 75.0,
+            "home_current_games": 11,
+            "away_current_games": 12,
+            "current_data_through": "2026-12-11",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401920698",
+          "date": "2026-12-13",
+          "tipoff_et": "04:00 PM ET",
+          "home_id": "261",
+          "away_id": "111",
+          "home": "Vermont Catamounts",
+          "away": "Northeastern Huskies",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "3:00 PM CT",
+          "venue": "Patrick Gymnasium",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 80.6,
+          "pred_away": 72.1,
+          "home_margin": 8.5,
+          "total": 152.6,
+          "home_prior_games": 34,
+          "away_prior_games": 31,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": 4.8,
+            "pred_home": 79.4,
+            "pred_away": 74.6,
+            "home_current_games": 13,
+            "away_current_games": 11,
+            "current_data_through": "2026-12-11",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401917572",
+          "date": "2026-12-13",
+          "tipoff_et": "04:00 PM ET",
+          "home_id": "2501",
+          "away_id": "331",
+          "home": "Portland Pilots",
+          "away": "Eastern Washington Eagles",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "3:00 PM CT",
+          "venue": "Chiles Center",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 78.7,
+          "pred_away": 78.4,
+          "home_margin": 0.3,
+          "total": 157.1,
+          "home_prior_games": 34,
+          "away_prior_games": 33,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": 7.2,
+            "pred_home": 83.7,
+            "pred_away": 76.4,
+            "home_current_games": 11,
+            "away_current_games": 11,
+            "current_data_through": "2026-12-11",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401921421",
+          "date": "2026-12-13",
+          "tipoff_et": "04:30 PM ET",
+          "home_id": "249",
+          "away_id": "326",
+          "home": "North Texas Mean Green",
+          "away": "Texas State Bobcats",
+          "neutral": true,
+          "completed": false,
+          "tipoff_ct": "3:30 PM CT",
+          "venue": "Ariat Arena",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 69.5,
+          "pred_away": 66.8,
+          "home_margin": 2.7,
+          "total": 136.3,
+          "home_prior_games": 33,
+          "away_prior_games": 32,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": -4.8,
+            "pred_home": 68.4,
+            "pred_away": 73.3,
+            "home_current_games": 10,
+            "away_current_games": 13,
+            "current_data_through": "2026-12-11",
+            "venue_margin": 0
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401929360",
+          "date": "2026-12-13",
+          "tipoff_et": "05:00 PM ET",
+          "home_id": "8",
+          "away_id": "250",
+          "home": "Arkansas Razorbacks",
+          "away": "UT Arlington Mavericks",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "4:00 PM CT",
+          "venue": "Bud Walton Arena",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 83.1,
+          "pred_away": 70.7,
+          "home_margin": 12.5,
+          "total": 153.8,
+          "home_prior_games": 37,
+          "away_prior_games": 32,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": 7.9,
+            "pred_home": 81.1,
+            "pred_away": 73.2,
+            "home_current_games": 10,
+            "away_current_games": 10,
+            "current_data_through": "2026-12-11",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401927376",
+          "date": "2026-12-13",
+          "tipoff_et": "05:00 PM ET",
+          "home_id": "2287",
+          "away_id": "2449",
+          "home": "Illinois State Redbirds",
+          "away": "North Dakota State Bison",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "4:00 PM CT",
+          "venue": "CEFCU Arena",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 73.0,
+          "pred_away": 70.9,
+          "home_margin": 2.2,
+          "total": 143.9,
+          "home_prior_games": 36,
+          "away_prior_games": 35,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": 10.7,
+            "pred_home": 82.3,
+            "pred_away": 71.6,
+            "home_current_games": 11,
+            "away_current_games": 14,
+            "current_data_through": "2026-12-11",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401921270",
+          "date": "2026-12-13",
+          "tipoff_et": "05:00 PM ET",
+          "home_id": "2352",
+          "away_id": "2115",
+          "home": "Loyola Maryland Greyhounds",
+          "away": "Central Connecticut Blue Devils",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "4:00 PM CT",
+          "venue": "Reitz Arena",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 76.0,
+          "pred_away": 75.9,
+          "home_margin": 0.2,
+          "total": 151.9,
+          "home_prior_games": 32,
+          "away_prior_games": 30,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": -3.1,
+            "pred_home": 68.1,
+            "pred_away": 71.2,
+            "home_current_games": 10,
+            "away_current_games": 10,
+            "current_data_through": "2026-12-11",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401920352",
+          "date": "2026-12-13",
+          "tipoff_et": "05:00 PM ET",
+          "home_id": "16",
+          "away_id": "2492",
+          "home": "Sacramento State Hornets",
+          "away": "Pepperdine Waves",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "4:00 PM CT",
+          "venue": "Hornet Pavilion",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 82.5,
+          "pred_away": 76.7,
+          "home_margin": 5.8,
+          "total": 159.2,
+          "home_prior_games": 31,
+          "away_prior_games": 32,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": -5.3,
+            "pred_home": 75.3,
+            "pred_away": 80.6,
+            "home_current_games": 8,
+            "away_current_games": 12,
+            "current_data_through": "2026-12-11",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401919789",
+          "date": "2026-12-13",
+          "tipoff_et": "05:00 PM ET",
+          "home_id": "2217",
+          "away_id": "2330",
+          "home": "Fairfield Stags",
+          "away": "Le Moyne Dolphins",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "4:00 PM CT",
+          "venue": "Leo D. Mahoney Arena",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 77.3,
+          "pred_away": 72.2,
+          "home_margin": 5.1,
+          "total": 149.5,
+          "home_prior_games": 34,
+          "away_prior_games": 32,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": 3.7,
+            "pred_home": 73.0,
+            "pred_away": 69.3,
+            "home_current_games": 11,
+            "away_current_games": 12,
+            "current_data_through": "2026-12-11",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401920729",
+          "date": "2026-12-13",
+          "tipoff_et": "06:00 PM ET",
+          "home_id": "2294",
+          "away_id": "2710",
+          "home": "Iowa Hawkeyes",
+          "away": "Western Illinois Leathernecks",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "5:00 PM CT",
+          "venue": "Carver-Hawkeye Arena",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 81.2,
+          "pred_away": 57.2,
+          "home_margin": 24.0,
+          "total": 138.4,
+          "home_prior_games": 37,
+          "away_prior_games": 31,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": 14.1,
+            "pred_home": 77.1,
+            "pred_away": 63.0,
+            "home_current_games": 10,
+            "away_current_games": 13,
+            "current_data_through": "2026-12-11",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401909779",
+          "date": "2026-12-13",
+          "tipoff_et": "06:00 PM ET",
+          "home_id": "66",
+          "away_id": "2428",
+          "home": "Iowa State Cyclones",
+          "away": "North Carolina Central Eagles",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "5:00 PM CT",
+          "venue": "Hilton Coliseum",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 86.8,
+          "pred_away": 60.6,
+          "home_margin": 26.2,
+          "total": 147.4,
+          "home_prior_games": 37,
+          "away_prior_games": 32,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": 13.8,
+            "pred_home": 76.6,
+            "pred_away": 62.7,
+            "home_current_games": 10,
+            "away_current_games": 12,
+            "current_data_through": "2026-12-11",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401917571",
+          "date": "2026-12-13",
+          "tipoff_et": "07:00 PM ET",
+          "home_id": "2377",
+          "away_id": "2351",
+          "home": "McNeese Cowboys",
+          "away": "Loyola Marymount Lions",
+          "neutral": true,
+          "completed": false,
+          "tipoff_ct": "6:00 PM CT",
+          "venue": "Lee's Family Forum",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 76.7,
+          "pred_away": 68.6,
+          "home_margin": 8.1,
+          "total": 145.3,
+          "home_prior_games": 34,
+          "away_prior_games": 32,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": 3.5,
+            "pred_home": 77.2,
+            "pred_away": 73.8,
+            "home_current_games": 9,
+            "away_current_games": 12,
+            "current_data_through": "2026-12-11",
+            "venue_margin": 0
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401921890",
+          "date": "2026-12-13",
+          "tipoff_et": "08:00 PM ET",
+          "home_id": "264",
+          "away_id": "26",
+          "home": "Washington Huskies",
+          "away": "UCLA Bruins",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "7:00 PM CT",
+          "venue": "Alaska Airlines Arena",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 74.0,
+          "pred_away": 73.7,
+          "home_margin": 0.3,
+          "total": 147.8,
+          "home_prior_games": 33,
+          "away_prior_games": 36,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": -4.3,
+            "pred_home": 72.5,
+            "pred_away": 76.8,
+            "home_current_games": 11,
+            "away_current_games": 10,
+            "current_data_through": "2026-12-11",
             "venue_margin": 3
           },
           "home_ats": {
