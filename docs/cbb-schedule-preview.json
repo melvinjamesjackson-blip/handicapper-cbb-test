@@ -1,49 +1,9 @@
 {
-  "updated_at": "2026-12-13T20:28:05.489227-06:00",
+  "updated_at": "2026-12-13T22:24:00.157356-06:00",
   "slates": {
     "2026-12-13": {
       "day": "2026-12-13",
       "games": [
-        {
-          "id": "401921890",
-          "date": "2026-12-13",
-          "tipoff_et": "08:00 PM ET",
-          "home_id": "264",
-          "away_id": "26",
-          "home": "Washington Huskies",
-          "away": "UCLA Bruins",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "7:00 PM CT",
-          "venue": "Alaska Airlines Arena",
-          "schedule_status": "In Progress",
-          "inactive": false,
-          "projection_available": true,
-          "pred_home": 74.0,
-          "pred_away": 73.7,
-          "home_margin": 0.3,
-          "total": 147.8,
-          "home_prior_games": 33,
-          "away_prior_games": 36,
-          "projection_source": "Historical baseline",
-          "comparison": {
-            "home_margin": -4.3,
-            "pred_home": 72.5,
-            "pred_away": 76.9,
-            "home_current_games": 11,
-            "away_current_games": 10,
-            "current_data_through": "2026-12-12",
-            "venue_margin": 3
-          },
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
         {
           "id": "401921705",
           "date": "2026-12-13",
@@ -158,6 +118,48 @@
             "pred_away": 71.9,
             "home_current_games": 11,
             "away_current_games": 11,
+            "current_data_through": "2026-12-12",
+            "venue_margin": 3
+          },
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401921890",
+          "date": "2026-12-13",
+          "tipoff_et": "08:00 PM ET",
+          "home_id": "264",
+          "away_id": "26",
+          "home": "Washington Huskies",
+          "away": "UCLA Bruins",
+          "neutral": false,
+          "completed": true,
+          "home_score": 78,
+          "away_score": 91,
+          "tipoff_ct": "7:00 PM CT",
+          "venue": "Alaska Airlines Arena",
+          "schedule_status": "Final",
+          "inactive": false,
+          "projection_available": true,
+          "pred_home": 74.0,
+          "pred_away": 73.7,
+          "home_margin": 0.3,
+          "total": 147.8,
+          "home_prior_games": 33,
+          "away_prior_games": 36,
+          "projection_source": "Historical baseline",
+          "comparison": {
+            "home_margin": -4.3,
+            "pred_home": 72.5,
+            "pred_away": 76.9,
+            "home_current_games": 11,
+            "away_current_games": 10,
             "current_data_through": "2026-12-12",
             "venue_margin": 3
           },
