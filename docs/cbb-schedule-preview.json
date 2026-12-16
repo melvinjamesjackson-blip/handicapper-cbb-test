@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T00:33:47.145053-06:00",
+  "updated_at": "2026-12-16T15:44:24.430132-06:00",
   "slates": {
     "2026-12-16": {
       "day": "2026-12-16",
@@ -13,10 +13,12 @@
           "home": "Arkansas-Pine Bluff Golden Lions",
           "away": "Ecclesia Royals",
           "neutral": false,
-          "completed": false,
+          "completed": true,
+          "home_score": 128,
+          "away_score": 70,
           "tipoff_ct": "11:00 AM CT",
           "venue": "H.O. Clemmons Arena",
-          "schedule_status": "Scheduled",
+          "schedule_status": "Final",
           "inactive": false,
           "projection_available": true,
           "pred_home": 87.6,
@@ -53,10 +55,12 @@
           "home": "Jacksonville State Gamecocks",
           "away": "Reinhardt Eagles",
           "neutral": false,
-          "completed": false,
+          "completed": true,
+          "home_score": 93,
+          "away_score": 50,
           "tipoff_ct": "11:00 AM CT",
           "venue": "Pete Mathews Coliseum",
-          "schedule_status": "Scheduled",
+          "schedule_status": "Final",
           "inactive": false,
           "projection_available": false,
           "reason": "Historical baseline unavailable: prior-season coverage required.",
@@ -79,10 +83,12 @@
           "home": "Rice Owls",
           "away": "College of Biblical Studies Ambassadors",
           "neutral": false,
-          "completed": false,
+          "completed": true,
+          "home_score": 74,
+          "away_score": 64,
           "tipoff_ct": "11:00 AM CT",
           "venue": "Tudor Fieldhouse",
-          "schedule_status": "Scheduled",
+          "schedule_status": "Final",
           "inactive": false,
           "projection_available": true,
           "pred_home": 92.4,
@@ -167,40 +173,6 @@
           "projection_available": false,
           "reason": "Historical baseline unavailable: prior-season coverage required.",
           "comparison_reason": "Insufficient current-season rating data",
-          "home_ats": {
-            "season": null,
-            "last_five": null
-          },
-          "away_ats": {
-            "season": null,
-            "last_five": null
-          }
-        },
-        {
-          "id": "401922256",
-          "date": "2026-12-16",
-          "tipoff_et": "06:00 PM ET",
-          "home_id": "2697",
-          "away_id": "2011",
-          "home": "West Florida Argonauts",
-          "away": "Alabama State Hornets",
-          "neutral": false,
-          "completed": false,
-          "tipoff_ct": "5:00 PM CT",
-          "venue": "UWF Field House",
-          "schedule_status": "Scheduled",
-          "inactive": false,
-          "projection_available": false,
-          "reason": "Historical baseline unavailable: prior-season coverage required.",
-          "comparison": {
-            "home_margin": 16.9,
-            "pred_home": 82.5,
-            "pred_away": 65.7,
-            "home_current_games": 12,
-            "away_current_games": 11,
-            "current_data_through": "2026-12-15",
-            "venue_margin": 3
-          },
           "home_ats": {
             "season": null,
             "last_five": null
@@ -653,6 +625,40 @@
           "projection_available": false,
           "reason": "Historical baseline unavailable: prior-season coverage required.",
           "comparison_reason": "Insufficient current-season rating data",
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401922256",
+          "date": "2026-12-16",
+          "tipoff_et": "07:00 PM ET",
+          "home_id": "2697",
+          "away_id": "2011",
+          "home": "West Florida Argonauts",
+          "away": "Alabama State Hornets",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "6:00 PM CT",
+          "venue": "UWF Field House",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": false,
+          "reason": "Historical baseline unavailable: prior-season coverage required.",
+          "comparison": {
+            "home_margin": 16.9,
+            "pred_home": 82.5,
+            "pred_away": 65.7,
+            "home_current_games": 12,
+            "away_current_games": 11,
+            "current_data_through": "2026-12-15",
+            "venue_margin": 3
+          },
           "home_ats": {
             "season": null,
             "last_five": null
