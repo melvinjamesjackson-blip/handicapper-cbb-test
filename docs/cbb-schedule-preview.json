@@ -1,13 +1,118 @@
 {
-  "updated_at": "2026-12-25T23:52:21.508016-06:00",
+  "updated_at": "2026-12-26T12:04:56.078076-06:00",
   "slates": {
-    "2026-12-25": {
-      "day": "2026-12-25",
-      "games": []
-    },
     "2026-12-26": {
       "day": "2026-12-26",
       "games": []
+    },
+    "2026-12-27": {
+      "day": "2026-12-27",
+      "games": [
+        {
+          "id": "401925784",
+          "date": "2026-12-27",
+          "tipoff_et": "02:00 PM ET",
+          "home_id": "2184",
+          "away_id": "128438",
+          "home": "Duquesne Dukes",
+          "away": "Cleary University Cougars",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "1:00 PM CT",
+          "venue": "UPMC Cooper Fieldhouse",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": false,
+          "reason": "Historical baseline unavailable: prior-season coverage required.",
+          "comparison_reason": "Insufficient current-season rating data",
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401911260",
+          "date": "2026-12-27",
+          "tipoff_et": "03:00 PM ET",
+          "home_id": "139",
+          "away_id": "2880",
+          "home": "Saint Louis Billikens",
+          "away": "Missouri Baptist Spartans",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "2:00 PM CT",
+          "venue": "Chaifetz Arena",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": false,
+          "reason": "Historical baseline unavailable: prior-season coverage required.",
+          "comparison_reason": "Insufficient current-season rating data",
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401928799",
+          "date": "2026-12-27",
+          "tipoff_et": "03:30 PM ET",
+          "home_id": "2534",
+          "away_id": "3158",
+          "home": "Sam Houston Bearkats",
+          "away": "Our Lady of the Lake Saints",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "2:30 PM CT",
+          "venue": "Bernard G. Johnson Coliseum",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": false,
+          "reason": "Historical baseline unavailable: prior-season coverage required.",
+          "comparison_reason": "Insufficient current-season rating data",
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        },
+        {
+          "id": "401920083",
+          "date": "2026-12-27",
+          "tipoff_et": "04:00 PM ET",
+          "home_id": "2244",
+          "away_id": "14632",
+          "home": "George Mason Patriots",
+          "away": "McDaniel Green Terror",
+          "neutral": false,
+          "completed": false,
+          "tipoff_ct": "3:00 PM CT",
+          "venue": "EagleBank Arena",
+          "schedule_status": "Scheduled",
+          "inactive": false,
+          "projection_available": false,
+          "reason": "Historical baseline unavailable: prior-season coverage required.",
+          "comparison_reason": "Insufficient current-season rating data",
+          "home_ats": {
+            "season": null,
+            "last_five": null
+          },
+          "away_ats": {
+            "season": null,
+            "last_five": null
+          }
+        }
+      ]
     }
   }
 }
